@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python.exe -c \"import processor; print\\('processor OK'\\); import main; print\\('main OK'\\)\")",
+      "Bash(.venv/Scripts/python.exe -c ' *)",
+      "Bash(.venv/Scripts/python.exe -c \"import processor; import main; print\\('OK'\\)\")"
+    ]
+  }
+}

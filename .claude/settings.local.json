@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/c/x/on/projs/gobmx/.venv/Scripts/python.exe -m pip list)"
+    ]
+  }
+}
